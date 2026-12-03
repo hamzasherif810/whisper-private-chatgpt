@@ -66,10 +66,10 @@ cd whisper-private-chatgpt
 ### 7. Configure environment variables
 
 ```bash
-nano .env
+cp .env_template.txt .env
 ```
 
-Paste the content of the `.env template.txt` file and save it.
+Add your own values
 
 ### 8. Create a virtual environment
 
