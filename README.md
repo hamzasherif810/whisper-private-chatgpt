@@ -1,12 +1,12 @@
 # whisper-private-chatgpt
-
+![diagram](diagram.png)
 Hi All,
 
 This project is a **Multi-model private chatbot**. You can either clone it locally or deploy it on a cloud server.
 
 I have deployed this code on a **g5.xlarge EC2 instance** (make sure that you have enough quota before initiating g5.xlarge).
 
-I have used this AMI:
+I have also used this AMI:
 > **Deep Learning OSS Nvidia Driver AMI GPU PyTorch 2.13 (Ubuntu 26.04) 20260812**
 
 because it comes with preinstalled Python3, Nvidia Driver (to run Ollama container using the Nvidia GPU), Docker, and Git.
